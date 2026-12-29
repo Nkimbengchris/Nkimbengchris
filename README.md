@@ -1,32 +1,42 @@
-# Christian Nkimbeng
+<p align="center">
+  <img src="./banner.png" alt="Christian Nkimbeng — Data Architect & Senior Data Engineer, Philadelphia" width="100%" />
+</p>
 
-Data Architect & Senior Data Engineer based in Philadelphia. I build trusted data platforms — lakehouses, warehouses, and ELT pipelines — that turn raw operational data into analytics and AI teams can rely on.
+I build the data layer companies make decisions on: ingestion pipelines, medallion lakehouses and warehouses, and governed models that analytics and AI teams can trust. My work sits where data meets the business — finance, logistics, and marketing — and where a wrong number has a real cost.
 
-## What I build
+**Currently:** Data Architect at Emeka, building AI-native financial automation (Kofi / Corvyx). **Background:** MSc Data Science, Rowan University · data roles since 2020 across telecom, university marketing operations, and financial platforms. **Based in:** Philadelphia, PA.
 
-- Medallion lakehouse and warehouse architectures (bronze / silver / gold)
-- ELT/ETL pipelines with data-quality checks, idempotent reruns, and observability
-- Dimensional models and semantic layers for business reporting
-- Logistics and financial data platforms, from ingestion to dashboard
+## Selected work
 
-## Featured projects
+| # | Project | What it proves | Stack |
+|---|---------|----------------|-------|
+| 01 | [**Logistics Wrapped**](https://github.com/Nkimbengchris/logistics_wrapped) — end-to-end logistics data platform, from raw JSON to a user-facing dashboard | ELT design, dbt modelling (staging → marts), API serving a gold-layer contract | Python · dlt · DuckDB · dbt · FastAPI · Next.js |
+| 02 | [**SQL Server Data Warehouse**](https://github.com/Nkimbengchris/sql-server-data-warehouse) — ERP + CRM sales data consolidated into a medallion warehouse | Warehouse architecture, stored-procedure ETL, dimensional modelling | SQL Server · T-SQL · ETL · star schema |
+| 03 | [**Databricks E-Commerce Lakehouse**](https://github.com/Nkimbengchris/databricks-ecommerce-lakehouse) — transactional data cleaned and modelled for ML and BI | PySpark at scale, medallion layers, analytics-ready gold tables | Databricks · PySpark · SQL · Tableau |
+| 04 | [**SafeGuard AI**](https://github.com/Nkimbengchris/safeguard) — privacy-first, on-device sensitive-content blocker | Edge AI product thinking: privacy and cost as architecture, not afterthoughts | TensorFlow.js · React · Chrome MV3 |
 
-- [logistics_wrapped](https://github.com/Nkimbengchris/logistics_wrapped) — logistics data platform: dlt ingestion into DuckDB, dbt transformations, Fastify API, React dashboard
-- [sql-server-data-warehouse](https://github.com/Nkimbengchris/sql-server-data-warehouse) — SQL Server warehouse with medallion architecture, ETL, and star-schema analytics
-- [databricks-ecommerce-lakehouse](https://github.com/Nkimbengchris/databricks-ecommerce-lakehouse) — e-commerce analytics on Databricks with PySpark, ML models, and Tableau
-- [safeguard](https://github.com/Nkimbengchris/safeguard) — privacy-first, edge-native sensitive-content blocker built with TensorFlow.js and React
+## How I work
+
+- **Gold is a contract.** One grain, one definition per metric. If two dashboards disagree, the model is wrong — fix the model.
+- **Pipelines must survive reruns.** Idempotent loads, backfills, and failure recovery are designed in, not patched on.
+- **Quality gates before gold.** Duplicates, negative values, and broken joins get caught in staging, never in a board deck.
+- **Governance is part of the build.** Access control, lineage, and PII handling ship with the pipeline.
+- **AI with a human in the loop.** Governed RAG and agent workflows on well-modelled data, with approval where the stakes are high.
 
 ## Core stack
 
-**Languages:** Python · SQL · TypeScript
-**Data platforms:** Databricks · Snowflake · SQL Server · PostgreSQL · DuckDB
-**Engineering:** ELT/ETL · dbt · dlt · dimensional modelling · data quality · CI/CD · Git
-**Cloud & analytics:** AWS · Azure · Tableau · Power BI
+| Area | Tools |
+|------|-------|
+| Languages | Python · SQL · TypeScript |
+| Platforms | Databricks · Snowflake · SQL Server · PostgreSQL · DuckDB |
+| Engineering | ELT/ETL · dbt · dlt · dimensional modelling · data quality · CI/CD · Git |
+| Cloud & analytics | AWS · Azure · Tableau · Power BI |
+| AI data engineering | RAG architecture · MCP integrations · governed agent workflows |
 
 ## Current focus
 
-AI-ready data platforms: governed RAG and agent workflows on top of well-modelled, access-controlled data — with human approval where the stakes are high.
+AI-ready data platforms: taking the discipline of the warehouse — contracts, quality, access control — and applying it to the data layer underneath LLM and agent systems, so automation acts on numbers a finance team would sign.
 
 ## Contact
 
-Philadelphia, PA · GitHub: [@Nkimbengchris](https://github.com/Nkimbengchris)
+Philadelphia, PA · [LinkedIn](https://www.linkedin.com/in/nkimbengchristian) · Open to Senior Data Engineer and Data Architect conversations.
