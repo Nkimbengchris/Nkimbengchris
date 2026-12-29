@@ -13,7 +13,8 @@ I build the data layer companies make decisions on: ingestion pipelines, medalli
 | 01 | [**Logistics Wrapped**](https://github.com/Nkimbengchris/logistics_wrapped) — end-to-end logistics data platform, from raw JSON to a user-facing dashboard | ELT design, dbt modelling (staging → marts), API serving a gold-layer contract | Python · dlt · DuckDB · dbt · FastAPI · Next.js |
 | 02 | [**SQL Server Data Warehouse**](https://github.com/Nkimbengchris/sql-server-data-warehouse) — ERP + CRM sales data consolidated into a medallion warehouse | Warehouse architecture, stored-procedure ETL, dimensional modelling | SQL Server · T-SQL · ETL · star schema |
 | 03 | [**Databricks E-Commerce Lakehouse**](https://github.com/Nkimbengchris/databricks-ecommerce-lakehouse) — transactional data cleaned and modelled for ML and BI | PySpark at scale, medallion layers, analytics-ready gold tables | Databricks · PySpark · SQL · Tableau |
-| 04 | [**SafeGuard AI**](https://github.com/Nkimbengchris/safeguard) — privacy-first, on-device sensitive-content blocker | Edge AI product thinking: privacy and cost as architecture, not afterthoughts | TensorFlow.js · React · Chrome MV3 |
+| 04 | [**Performance Marketing Lakehouse**](https://github.com/Nkimbengchris/performance-marketing-lakehouse-snowflake) — eight ad-platform feeds normalised into one governed gold table for media buyers | Multi-source ingestion, quality gates before gold, cost-aware warehouse design, privacy by design | Snowflake · Python · SQL · CI |
+| 05 | [**SafeGuard AI**](https://github.com/Nkimbengchris/safeguard) — privacy-first, on-device sensitive-content blocker | Edge AI product thinking: privacy and cost as architecture, not afterthoughts | TensorFlow.js · React · Chrome MV3 |
 
 ## How I work
 
