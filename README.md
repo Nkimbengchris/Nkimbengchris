@@ -30,6 +30,10 @@ I build data pipelines for teams that need to explain where a number came from. 
 
 [PySpark evaluation](https://github.com/Nkimbengchris/databricks-ecommerce-lakehouse/blob/master/catalog.py) · [Databricks notebook](https://github.com/Nkimbengchris/databricks-ecommerce-lakehouse/blob/master/Ecomm_big_data.ipynb)
 
+## [Data Plumbing](https://github.com/Nkimbengchris/Nkimbengchris/tree/main/blog)
+
+I write about the engineering decisions behind my projects. Start with [the $6 ad that hid a double count](https://github.com/Nkimbengchris/Nkimbengchris/tree/main/blog/ad-budget), [the package that went backwards](https://github.com/Nkimbengchris/Nkimbengchris/tree/main/blog/hoodie-tracking) or [the 1,200 missing from my monthly report](https://github.com/Nkimbengchris/Nkimbengchris/tree/main/blog/missing-month).
+
 ## Beyond the warehouse
 
 [SafeGuard](https://github.com/Nkimbengchris/safeguard) is a Chrome extension prototype for on-device image classification. Its [queue tests](https://github.com/Nkimbengchris/safeguard/blob/main/safeguard-extension/tests/queue.test.js) cover overlapping requests, failed image loads and recovery.

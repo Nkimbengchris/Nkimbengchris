@@ -1,0 +1,25 @@
+# Data Plumbing
+
+**Christian Nkimbeng** · Philadelphia · [GitHub profile](https://github.com/Nkimbengchris)
+
+I write about the moment a number stops making sense. Each post follows one question into a real project, with a small experiment you can run yourself.
+
+## Articles
+
+### [My ad budget doubled. The dashboard still said $6.](./ad-budget/README.md)
+
+A duplicated ad makes the spend look awful and the cost per signup look perfectly fine. I put my Snowflake quality check to the test.
+
+**Data quality** · Campaign performance · DuckDB SQL
+
+### [My hoodie arrived. Why is it back on the truck?](./hoodie-tracking/README.md)
+
+Two updates arrive out of order. I try a change feed for Logistics Wrapped and show which message should win.
+
+**Change data capture** · Logistics Wrapped · DuckDB SQL
+
+### [The 1,200 I couldn’t put on a calendar](./missing-month/README.md)
+
+One sale has a shipping date and no usable order date. I follow it from the source file to a disagreement between two reports.
+
+**Metric definitions** · Sales warehouse · SQL Server and DuckDB
