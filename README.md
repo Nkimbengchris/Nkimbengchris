@@ -1,43 +1,35 @@
-<p align="center">
-  <img src="./banner.png" alt="Christian Nkimbeng — Data Architect & Senior Data Engineer, Philadelphia" width="100%" />
-</p>
+<img src="./banner.png" alt="Christian Nkimbeng, Data Architect and Senior Data Engineer in Philadelphia" width="100%" />
 
-I build the data layer companies make decisions on: ingestion pipelines, medallion lakehouses and warehouses, and governed models that analytics and AI teams can trust. My work sits where data meets the business — finance, logistics, and marketing — and where a wrong number has a real cost.
+I build data pipelines for teams that need to explain where a number came from. At Emeka, I worked on QuickBooks ingestion and ledger reconciliation across multiple company files. Two accounts could share a name and still belong to different books. That experience changed how I design joins, check totals, and recover from failed loads.
 
-**Currently:** Data Architect at Emeka, building AI-native financial automation (Kofi / Corvyx). **Background:** MSc Data Science, Rowan University · data roles since 2020 across telecom, university marketing operations, and financial platforms. **Based in:** Philadelphia, PA.
+**Philadelphia, PA** · MS in Data Science, Rowan University · [Connect on LinkedIn](https://www.linkedin.com/in/nkimbengchristian)
 
-## Selected work
+## Selected engineering projects
 
-| # | Project | What it proves | Stack |
-|---|---------|----------------|-------|
-| 01 | [**Logistics Wrapped**](https://github.com/Nkimbengchris/logistics_wrapped) — end-to-end logistics data platform, from raw JSON to a user-facing dashboard | ELT design, dbt modelling (staging → marts), API serving a gold-layer contract | Python · dlt · DuckDB · dbt · FastAPI · Next.js |
-| 02 | [**SQL Server Data Warehouse**](https://github.com/Nkimbengchris/sql-server-data-warehouse) — ERP + CRM sales data consolidated into a medallion warehouse | Warehouse architecture, stored-procedure ETL, dimensional modelling | SQL Server · T-SQL · ETL · star schema |
-| 03 | [**Databricks E-Commerce Lakehouse**](https://github.com/Nkimbengchris/databricks-ecommerce-lakehouse) — transactional data cleaned and modelled for ML and BI | PySpark at scale, medallion layers, analytics-ready gold tables | Databricks · PySpark · SQL · Tableau |
-| 04 | [**Performance Marketing Lakehouse**](https://github.com/Nkimbengchris/performance-marketing-lakehouse-snowflake) — eight ad-platform feeds normalised into one governed gold table for media buyers | Multi-source ingestion, quality gates before gold, cost-aware warehouse design, privacy by design | Snowflake · Python · SQL · CI |
-| 05 | [**SafeGuard AI**](https://github.com/Nkimbengchris/safeguard) — privacy-first, on-device sensitive-content blocker | Edge AI product thinking: privacy and cost as architecture, not afterthoughts | TensorFlow.js · React · Chrome MV3 |
+### [Logistics Wrapped](https://github.com/Nkimbengchris/logistics_wrapped)
 
-## How I work
+**What happens if a shipment arrives twice?** I built a Python pipeline that checks a new DuckDB snapshot before the API serves it. In a synthetic run, 133 of 500 orders qualified as deliveries. The replay test injects a second shipment and verifies that the previous report stays unchanged.
 
-- **Gold is a contract.** One grain, one definition per metric. If two dashboards disagree, the model is wrong — fix the model.
-- **Pipelines must survive reruns.** Idempotent loads, backfills, and failure recovery are designed in, not patched on.
-- **Quality gates before gold.** Duplicates, negative values, and broken joins get caught in staging, never in a board deck.
-- **Governance is part of the build.** Access control, lineage, and PII handling ship with the pipeline.
-- **AI with a human in the loop.** Governed RAG and agent workflows on well-modelled data, with approval where the stakes are high.
+[Replay test](https://github.com/Nkimbengchris/logistics_wrapped/blob/master/tests/test_snapshot.py) · [dbt reconciliation](https://github.com/Nkimbengchris/logistics_wrapped/blob/master/logistics_dbt/tests/reconcile_deliveries.sql) · [FastAPI service](https://github.com/Nkimbengchris/logistics_wrapped/blob/master/api/main.py)
 
-## Core stack
+### [Campaign performance on Snowflake](https://github.com/Nkimbengchris/performance-marketing-lakehouse-snowflake)
 
-| Area | Tools |
-|------|-------|
-| Languages | Python · SQL · TypeScript |
-| Platforms | Databricks · Snowflake · SQL Server · PostgreSQL · DuckDB |
-| Engineering | ELT/ETL · dbt · dlt · dimensional modelling · data quality · CI/CD · Git |
-| Cloud & analytics | AWS · Azure · Tableau · Power BI |
-| AI data engineering | RAG architecture · MCP integrations · governed agent workflows |
+**Can a duplicate ad leave cost per conversion looking right?** Yes, if spend and conversions both double. I check individual ad records before rolling up 3,150 synthetic rows from five buying platforms into 630 campaign summaries.
 
-## Current focus
+[Quality checks](https://github.com/Nkimbengchris/performance-marketing-lakehouse-snowflake/blob/master/sql/05_quality_checks.sql) · [Publication SQL](https://github.com/Nkimbengchris/performance-marketing-lakehouse-snowflake/blob/master/sql/04_gold.sql) · [Failure tests](https://github.com/Nkimbengchris/performance-marketing-lakehouse-snowflake/blob/master/tests/test_reconciliation.py)
 
-AI-ready data platforms: taking the discipline of the warehouse — contracts, quality, access control — and applying it to the data layer underneath LLM and agent systems, so automation acts on numbers a finance team would sign.
+### [Sales reconciliation in SQL Server](https://github.com/Nkimbengchris/sql-server-data-warehouse)
 
-## Contact
+**Why does the monthly report come up 1,200 short?** One order has an invalid date. I kept the sale in the warehouse, reported the undated amount separately and added checks that reconcile both totals after the CRM and ERP joins.
 
-Philadelphia, PA · [LinkedIn](https://www.linkedin.com/in/nkimbengchristian) · Open to Senior Data Engineer and Data Architect conversations.
+[Source records](https://github.com/Nkimbengchris/sql-server-data-warehouse/blob/master/Datasets/source_crm/sales_details.csv) · [Star schema](https://github.com/Nkimbengchris/sql-server-data-warehouse/blob/master/Scripts/gold/ddl_gold.sql) · [Expected totals](https://github.com/Nkimbengchris/sql-server-data-warehouse/blob/master/Tests/sample_totals.sql)
+
+### [E-commerce catalog analysis on Databricks](https://github.com/Nkimbengchris/databricks-ecommerce-lakehouse)
+
+**Is the model worth deploying?** On 20,401 held-out observations, linear regression improved stock prediction error by just 0.006 units over the training mean. I’d keep the baseline and collect dated inventory movements before building a demand forecast.
+
+[PySpark evaluation](https://github.com/Nkimbengchris/databricks-ecommerce-lakehouse/blob/master/catalog.py) · [Databricks notebook](https://github.com/Nkimbengchris/databricks-ecommerce-lakehouse/blob/master/Ecomm_big_data.ipynb)
+
+## Beyond the warehouse
+
+[SafeGuard](https://github.com/Nkimbengchris/safeguard) is a Chrome extension prototype for on-device image classification. Its [queue tests](https://github.com/Nkimbengchris/safeguard/blob/main/safeguard-extension/tests/queue.test.js) cover overlapping requests, failed image loads and recovery.
