@@ -2,9 +2,21 @@
 
 **Christian Nkimbeng** · Philadelphia · [GitHub profile](https://github.com/Nkimbengchris)
 
-I write about the moment a number stops making sense. Each post follows one question into a real project, with a small experiment you can run yourself.
+I write about data engineering through everyday puzzles. Start with a concert ticket, a sneaker drop or a suspicious ad bill and follow the numbers with me.
 
 ## Articles
+
+### [The scanner got faster. Why is the line still growing?](./concert-line/README.md)
+
+Six minutes until you’re inside, fifteen until the line clears. Which number belongs on a Kafka dashboard?
+
+**Consumer lag** · 30 Dec 2026 · 3 min read
+
+### [We sold three pairs of sneakers. Inventory went up by nine.](./sneaker-drop/README.md)
+
+Three files, two snapshots and one very optimistic inventory report. Here’s how Iceberg decides which files count.
+
+**Iceberg snapshots** · 30 Dec 2026 · 3 min read
 
 ### [My ad budget doubled. The dashboard still said $6.](./ad-budget/README.md)
 
