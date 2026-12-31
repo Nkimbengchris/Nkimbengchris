@@ -6,6 +6,12 @@ I write about data engineering through everyday puzzles. Start with a concert ti
 
 ## Articles
 
+### [How did he know my coat was missing without searching the racks?](./coat-check/README.md)
+
+Ticket 7 is missing. I put twelve coats in order, then changed the rack size to see what a Parquet reader could skip.
+
+**Parquet row group pruning** · 31 Dec 2026 · 3 min read
+
 ### [The scanner got faster. Why is the line still growing?](./concert-line/README.md)
 
 Six minutes until you’re inside, fifteen until the line clears. Which number belongs on a Kafka dashboard?

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="title desc">
+<title id="title">Claim ticket 7</title>
+<desc id="desc">Two winter coats frame an empty hanger. A coral claim ticket hangs in the space where the missing coat should be.</desc>
+<rect width="900" height="600" fill="#fff6e5"/>
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" fill="#132f85">
+<path d="M0 63H900" stroke="#102c78" stroke-width="19"/>
+<path d="M0 59H900" stroke="#1744cf" stroke-width="5"/>
+<g transform="translate(114 0)" stroke="#102c78" stroke-width="5">
+<path fill="none" stroke-width="8" d="M-24 66a24 24 0 1 1 30 24Q0 94 0 127"/>
+<path fill="#1744cf" d="M-54 133L-151 182Q-166 189 -176 235L-231 605H231L176 235Q166 189 151 182L54 133Z"/>
+<path stroke="#fff6e5" stroke-width="4" d="M-153 193Q-119 240 -122 335L-136 602M153 193Q119 240 122 335L136 602M-111 505L-47 471L-40 491L-104 526ZM111 505L47 471L40 491L104 526Z" fill="none"/>
+<path fill="#102c78" d="M-58 133L0 375L58 133Z"/>
+<path fill="#527fff" d="M-54 126L-109 204L-73 214L-107 245L0 388L107 245L73 214L109 204L54 126L0 361Z"/>
+<path fill="none" stroke="#fff6e5" stroke-width="3" stroke-dasharray="6 9" d="M-54 145L-93 197L-57 210L-92 244L0 370L92 244L57 210L93 197L54 145"/>
+<path fill="#527fff" d="M-54 126Q0 109 54 126L43 176Q0 146 -43 176Z"/>
+<path d="M-12 376V606" stroke="#fff6e5" stroke-width="3"/>
+<circle cx="13" cy="411" r="10" fill="#fff6e5" stroke-width="3"/><circle cx="13" cy="483" r="10" fill="#fff6e5" stroke-width="3"/><circle cx="13" cy="555" r="10" fill="#fff6e5" stroke-width="3"/>
+</g>
+<g transform="translate(786 0)" stroke="#102c78" stroke-width="5">
+<path fill="none" stroke-width="8" d="M-24 66a24 24 0 1 1 30 24Q0 94 0 127"/>
+<path fill="#b7ceff" d="M-54 133L-151 182Q-166 189 -176 235L-231 605H231L176 235Q166 189 151 182L54 133Z"/>
+<path stroke="#1744cf" stroke-width="4" d="M-153 193Q-119 240 -122 335L-136 602M153 193Q119 240 122 335L136 602M-111 505L-47 471L-40 491L-104 526ZM111 505L47 471L40 491L104 526Z" fill="none"/>
+<path fill="#102c78" d="M-58 133L0 375L58 133Z"/>
+<path fill="#fff6e5" d="M-54 126L-109 204L-73 214L-107 245L0 388L107 245L73 214L109 204L54 126L0 361Z"/>
+<path fill="none" stroke="#1744cf" stroke-width="3" stroke-dasharray="6 9" d="M-54 145L-93 197L-57 210L-92 244L0 370L92 244L57 210L93 197L54 145"/>
+<path fill="#fff6e5" d="M-54 126Q0 109 54 126L43 176Q0 146 -43 176Z"/>
+<path d="M-12 376V606" stroke="#1744cf" stroke-width="3"/>
+<circle cx="13" cy="411" r="10" fill="#1744cf" stroke-width="3"/><circle cx="13" cy="483" r="10" fill="#1744cf" stroke-width="3"/><circle cx="13" cy="555" r="10" fill="#1744cf" stroke-width="3"/>
+</g>
+<path d="M414 65C414 17 485 16 485 64C485 99 450 91 450 124V149C435 172 372 183 315 224Q279 253 326 254H574Q621 253 585 224C528 183 465 172 450 149" fill="none" stroke="#102c78" stroke-width="12"/>
+<path d="M317 237Q450 262 583 237" stroke="#1744cf" stroke-width="4" fill="none"/>
+<g transform="rotate(-11 450 400)" stroke="#102c78" stroke-width="5">
+<path d="M459 335C407 224 514 210 459 335" fill="none"/>
+<path d="M374 339L406 307H508L540 339V420a13 13 0 0 0 0 26V533H374V446a13 13 0 0 0 0-26Z" fill="#102c78"/>
+<path d="M365 330L397 298H499L531 330V411a13 13 0 0 0 0 26V524H365V437a13 13 0 0 0 0-26Z" fill="#ff705d"/>
+<circle cx="448" cy="324" r="10" fill="#fff6e5"/>
+<path d="M448 324Q443 287 442 274" fill="none"/>
+<path d="M383 458H513" stroke-dasharray="6 9" stroke-width="3"/>
+<text x="448" y="438" font-size="119" font-weight="bold" text-anchor="middle" stroke="none">7</text>
+<path d="M391 481H505M391 493H505" stroke-width="3"/>
+</g>
+<path d="M321 346L352 363M315 389L341 391M572 331L548 355M583 381L562 384" stroke="#ff705d" stroke-width="8"/>
+</g>
+</svg>
