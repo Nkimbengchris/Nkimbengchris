@@ -6,6 +6,12 @@ I write about data engineering through everyday puzzles. Start with a concert ti
 
 ## Articles
 
+### [How did two coffees earn me three stamps, then just one?](./coffee-stamps/README.md)
+
+Two cafés hand me receipt 42. I replay one purchase in SQLite to see how a loyalty app can tell a retry from a second latte.
+
+**Idempotency** · 1 Jan 2027 · 3 min read
+
 ### [How did he know my coat was missing without searching the racks?](./coat-check/README.md)
 
 Ticket 7 is missing. I put twelve coats in order, then changed the rack size to see what a Parquet reader could skip.
